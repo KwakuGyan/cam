@@ -1,0 +1,44 @@
+        body{
+            background-color: plum;
+            color: black;
+        }
+         .pizza{
+            background-color: crimson;
+            color: black;
+            padding: 30px;
+            text-align: center;
+         }
+         .shoping{
+          display: flex;
+          justify-content: space-around;
+          padding: 30px;
+          flex-wrap: wrap;
+         }
+         .pizza-card{
+            background-color: black;
+            border-radius: 30px;
+            color: rgb(252, 252, 255);
+            width: 400px;
+            box-shadow: 0 2px 8px black;
+         }
+         footer{
+            color:black;
+            text-align: center;
+         }
+         .menu h1{
+           text-align: center;
+         }
+         .menu{
+            background-color: black;
+            border-radius: 50px;
+            color: aliceblue;
+            width: 400px;
+            text-align: center;
+            padding: 20px;
+         }
+         .get{
+            text-align: center;
+         }
+         .navd{
+        background-color: #fff;
+         }
